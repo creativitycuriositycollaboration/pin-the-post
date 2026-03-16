@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pin the Post‑its!</title>
+  <style>
+    .note {
+      width:70px;
+      height:70px;
+      border-radius:6px;
+      cursor:grab;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:absolute;
+      font-size:32px;
+      user-select:none;
+      touch-action:none;
+      transition:transform 0.15s ease;
+    }
+    .pinned {
+      animation: pop 0.25s ease;
+    }
+    @keyframes pop {
+      0% { transform:scale(1); }
+      50% { transform:scale(1.25); }
+      100% { transform:scale(1); }
+    }
+  </style>
+</head>
+
+<body style="font-family: Arial; margin: auto; max-width: 500px; text-align: center;">
+
+  <div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8QMaqJwhQVQgvmHeG_PJ21o1TSGos6MIZ3z3wVjY6aEEFwOauqtx-E_A_ojmi4ZRpMn96W6eDJJSfRS1wjEVVwAMki8TPhslkuJTtfEjvmC5Esw_Ej48QloOlKXgcqVSJBhJUazfwPzKfFVffXxFtFVYeegnIcT0gvuNlvhFoWVI9d_zyervnIZQoRe0/s1069/Screenshot_20260206_225100_Samsung%20Internet.jpg">
+      <img border="0" height="300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8QMaqJwhQVQgvmHeG_PJ21o1TSGos6MIZ3z3wVjY6aEEFwOauqtx-E_A_ojmi4ZRpMn96W6eDJJSfRS1wjEVVwAMki8TPhslkuJTtfEjvmC5Esw_Ej48QloOlKXgcqVSJBhJUazfwPzKfFVffXxFtFVYeegnIcT0gvuNlvhFoWVI9d_zyervnIZQoRe0/s320/Screenshot_20260206_225100_Samsung%20Internet.jpg" width="320" />
+    </a>
+  </div>
+
+  <div id="stats" style="border-radius: 6px; border: 1px solid rgb(204, 204, 204); font-family: monospace; margin-bottom: 15px; padding: 8px; text-align: left; white-space: pre;">
+    Loading stats...
+  </div>
+
+  <h2>Pin the Post‑its!</h2>
+  <p>Smiley face post-it notes go in the top row. Animal post-it notes go in the bottom row.</p>
+
+  <div id="grid" style="display: grid; gap: 10px; grid-template-columns: 1fr 1fr 1fr; margin-top: 10px;">
+    <div class="slot" data-slot="top" style="border-radius: 6px; border: 3px solid hotpink; height: 90px; position: relative;">
